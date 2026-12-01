@@ -1,0 +1,10 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist/avyu-angular/browser",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/admin", "destination": "/index.csr.html" },
+    { "source": "/work/:slug", "destination": "/index.csr.html" }
+  ]
+}
