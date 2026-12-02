@@ -14,7 +14,7 @@ import { Wordmark } from './wordmark';
         <div class="foot">
           <div>
             <a class="logo" routerLink="/" aria-label="AVYU Digitech home"><app-wordmark [height]="52" /></a>
-            <p>Websites, online stores and digital marketing for businesses </p>
+            <p>Websites, online stores and digital marketing for businesses in India and around the world.</p>
             @for (c of contacts(); track c.label) {
               <p>{{ c.label }}:
                 @if (c.href) { <a class="ac-text" [href]="c.href" target="_blank" rel="noopener noreferrer">{{ c.value }}</a> }

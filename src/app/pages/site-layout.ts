@@ -46,6 +46,17 @@ export class SiteLayout {
       };
       addEventListener('scroll', onScroll, { passive: true });
       destroyRef.onDestroy(() => removeEventListener('scroll', onScroll));
+
+      // Uploaded images: block right-click "Save image" and dragging to the desktop
+      const blockImg = (e: Event) => {
+        if ((e.target as HTMLElement)?.tagName === 'IMG') e.preventDefault();
+      };
+      document.addEventListener('contextmenu', blockImg);
+      document.addEventListener('dragstart', blockImg);
+      destroyRef.onDestroy(() => {
+        document.removeEventListener('contextmenu', blockImg);
+        document.removeEventListener('dragstart', blockImg);
+      });
     });
   }
 }

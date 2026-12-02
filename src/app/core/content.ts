@@ -295,7 +295,7 @@ export const faqs = [
     a: "It depends on what you need: the number of pages, whether you sell online, and the integrations involved. We send a custom quote based on your requirements before any work starts, so you know the cost upfront.",
   },
   {
-    q: "Why should we trust AVYU Digitech?",
+    q: "Why should we trust a new agency?",
     a: "You can open our live client projects in the portfolio, talk to us before you commit, and review the work as it is built. The written scope that comes with your quote makes clear what we will deliver.",
   },
   {

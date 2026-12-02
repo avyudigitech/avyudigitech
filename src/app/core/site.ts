@@ -24,4 +24,12 @@ export function whatsappLink(number?: string | null, text?: string): string | nu
 
 export const whatsappGreeting = 'Hi AVYU Digitech, I would like to start a project.';
 
+/**
+ * Opens a new email in Gmail (in the browser, or the Gmail app on phones) with the address and subject filled in.
+ * Used for the Gmail buttons, because a plain mailto: link does nothing on computers with no mail app set up.
+ */
+export function gmailCompose(email: string, subject = 'New project enquiry'): string {
+  return `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}&su=${encodeURIComponent(subject)}`;
+}
+
 export const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;

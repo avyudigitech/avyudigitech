@@ -7,9 +7,9 @@
   --fg:#F3F0E9; --muted:#A0A5AF; --dim:#6F7581;
   --ac:#EDB65B; --ac-rgb:237,182,91; --ink:#0B0B0C;
   --blue:#0F2A8E; --blue-2:#1B3FC2; --maroon:#6A1320;
-  --display:'Geist','Geist Variable','Noto Sans Telugu','Noto Sans Devanagari','Noto Sans Arabic',ui-sans-serif,system-ui,sans-serif;
+  --display:'Geist','Geist Variable','Noto Sans Telugu','Noto Sans Devanagari','Noto Sans Tamil','Noto Sans Kannada','Noto Sans Arabic',ui-sans-serif,system-ui,sans-serif;
   --serif:'Instrument Serif',Georgia,serif;
-  --wide:'Unbounded','Geist','Noto Sans Telugu','Noto Sans Devanagari','Noto Sans Arabic',ui-sans-serif,sans-serif;
+  --wide:'Unbounded','Geist','Noto Sans Telugu','Noto Sans Devanagari','Noto Sans Tamil','Noto Sans Kannada','Noto Sans Arabic',ui-sans-serif,sans-serif;
   --mono:'Geist Mono',ui-monospace,monospace;
   --loop:8s;
   color-scheme:dark;
@@ -85,6 +85,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .ib svg{width:18px;height:18px}
 .ib.wa{background:#25D366;border-color:#25D366;color:#fff}
 .ib.wa svg{width:20px;height:20px}
+.ib.mail{background:#fff;border-color:#fff}
+.ib.mail svg{width:20px;height:auto}
+.quick .q-mail svg{width:20px;height:auto}
 .anav .lang{min-height:42px}
 .pal{position:relative}
 .pal-dot{width:18px;height:18px;border-radius:999px;background:var(--ac);box-shadow:0 0 0 3px rgba(var(--ac-rgb),.25);transition:background .3s}
@@ -103,7 +106,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .presents i svg{width:14px;height:14px}
 .kicker{margin-top:0;font-size:clamp(28px,3.4vw,44px);line-height:1.1}
 .ahero h1{margin-top:6px;font-size:clamp(54px,10vw,136px);font-weight:800;letter-spacing:-.05em;line-height:.95;color:var(--ac);text-shadow:0 0 60px rgba(var(--ac-rgb),.25)}
-html[lang="te"] .ahero h1,html[lang="hi"] .ahero h1,html[lang="ar"] .ahero h1,html[lang="zh"] .ahero h1{font-size:clamp(40px,6.6vw,96px);letter-spacing:-.01em;line-height:1.2}
+html[lang="te"] .ahero h1,html[lang="hi"] .ahero h1,html[lang="ta"] .ahero h1,html[lang="kn"] .ahero h1,html[lang="de"] .ahero h1,html[lang="pl"] .ahero h1,html[lang="ar"] .ahero h1,html[lang="zh"] .ahero h1{font-size:clamp(40px,6.6vw,96px);letter-spacing:-.01em;line-height:1.2}
 .ahero .lede{margin:28px auto 0;max-width:580px;color:var(--muted);font-size:17px}
 .ahero .cta{margin-top:28px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
 
@@ -585,3 +588,7 @@ footer{border-top:1px solid var(--line);padding-block:56px 40px}
 
 /* Inner pages share the dark stage */
 .page-top{padding-top:40px}
+
+/* Uploaded images (projects, team, reviews): no dragging, no long-press save, no right-click save (see site-layout.ts).
+   This stops casual downloading; screenshots can never be fully prevented on the web. */
+main img{-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
