@@ -4,7 +4,7 @@
   "scripts": {
     "start": "ng serve",
     "dev": "ng serve",
-    "prebuild": "node scripts/sitemap.mjs",
+    "prebuild": "node scripts/env.mjs && node scripts/sitemap.mjs",
     "build": "ng build",
     "postbuild": "node scripts/postbuild.mjs",
     "preview": "npx serve dist/avyu-angular/browser"
