@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin
 
-Sitemap: https://avyu.vercel.app/sitemap.xml
+Sitemap:https://www.avyudigitech.com/sitemap.xml
