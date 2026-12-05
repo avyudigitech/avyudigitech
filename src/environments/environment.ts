@@ -4,7 +4,7 @@
  */
 export const environment = {
   /** Your final domain once bought, for example https://avyu.in (no trailing slash) */
-  siteUrl: 'https://avyu.vercel.app',
+  siteUrl: 'https://www.avyudigitech.com',
 
   /** Supabase > Project Settings > API */
   supabaseUrl: 'https://jpdbsruzavkpfjvzdpha.supabase.co',
